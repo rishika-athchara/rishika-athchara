@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Rishika521&label=Profile+Views&color=00f0ff&style=flat-square" alt="Profile Views" height="26"/>
+<img src="https://komarev.com/ghpvc/?username=rishika-athchara&label=Profile+Views&color=00f0ff&style=flat-square" alt="Profile Views" height="26"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Open%20to-Opportunities-7ee787?style=flat-square&labelColor=1c2333" alt="Open to Opportunities" height="26"/>
 &nbsp;
