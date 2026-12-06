@@ -2,10 +2,6 @@
 
 <img src="./starry-banner.png" width="100%" alt="Rishika Athchara - Starry Portfolio Banner" />
 
-### ✦ FULL STACK DEVELOPER · COMPUTER SCIENCE STUDENT ✦
-
-**Learning. Building. Growing.**
-
 </div>
 ---
 
