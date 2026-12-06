@@ -3,6 +3,7 @@
 <img src="./starry-banner.png" width="100%" alt="Rishika Athchara - Starry Portfolio Banner" />
 
 </div>
+
 ---
 
 ## ♡ About Me
