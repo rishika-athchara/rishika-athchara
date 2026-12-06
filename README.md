@@ -1,19 +1,12 @@
-&#x20;\<!-- README.md -->
+<div align="center">
 
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:F9DDE0,35\:EAB4BE,70\:C47A91,100:702B46&height=210&section=header&text=Rishika%20Athchara&fontSize=48&fontColor=542638&fontAlignY=38&desc=Where%20Creativity%20Meets%20Intelligent%20Technology&descSize=14&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0\:F9DDE0,35\:EAB4BE,70\:C47A91,100:702B46\&height=210\&section=header\&text=Rishika%20Athchara\&fontSize=48\&fontColor=542638\&fontAlignY=38\&desc=Where%20Creativity%20Meets%20Intelligent%20Technology\&descSize=14\&descAlignY=58\&animation=fadeIn)" width="100%" />
+<img src="./starry-banner.png" width="100%" alt="Rishika Athchara - Starry Portfolio Banner" />
 
 ### ✦ FULL STACK DEVELOPER · COMPUTER SCIENCE STUDENT ✦
 
 **Learning. Building. Growing.**
 
-
-\
-
-
-\</div>
-
+</div>
 ---
 
 ## ♡ About Me
@@ -33,29 +26,27 @@ I enjoy transforming ideas into innovative solutions through programming, design
 
 ---
 
+
 ## ✧ Tech Stack & Skills
 
-**Programming Languages**
+### 💻 Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=java,python,c,js,ts,sql](https://skillicons.dev/icons?i=java,python,c,js,ts,sql)" /> \</p>
+![Java](https://skillicons.dev/icons?i=java,python,c,js,ts)
 
-**Frontend Development**
+### 🎨 Frontend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite)" /> \</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite)
 
-**Backend & Databases**
+### ⚙️ Backend & Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,flask,mongodb,postgres,mysql](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,flask,mongodb,postgres,mysql)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,flask,mongodb,postgres,mysql)
 
-**Tools & Platforms**
+### 🛠️ Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,idea,vercel](https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,idea,vercel)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,idea,vercel)
 
 ---
+
 
 ## ✧ Featured Projects
 
@@ -87,21 +78,34 @@ My personal digital space showcasing my journey, projects, technical skills, and
 
 ---
 
+
+
+
 ## ✧ GitHub Analytics
 
-\<div align="center">
+### ♡ GitHub Statistics
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rishika-athchara&show_icons=true&hide_border=true&bg_color=FFF0F1&title_color=873D58&icon_color=C47791&text_color=654353&border_radius=15](https://github-readme-stats.vercel.app/api?username=rishika-athchara\&show_icons=true\&hide_border=true\&bg_color=FFF0F1\&title_color=873D58\&icon_color=C47791\&text_color=654353\&border_radius=15)" />
+<div align="center">
+<img src="https://github-stats-extended.vercel.app/api?username=rishika-athchara&show_icons=true&hide_border=true&bg_color=FFF0F1&title_color=873D58&icon_color=C47791&text_color=654353" width="100%" />
+</div>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rishika-athchara&layout=compact&hide_border=true&bg_color=FFF0F1&title_color=873D58&text_color=654353&border_radius=15](https://github-readme-stats.vercel.app/api/top-langs/?username=rishika-athchara\&layout=compact\&hide_border=true\&bg_color=FFF0F1\&title_color=873D58\&text_color=654353\&border_radius=15)" />
+### ♡ Contribution Streak
 
-\<br/>
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=rishika-athchara&hide_border=true&background=FFF0F1&ring=873D58&fire=702B46&currStreakLabel=873D58&sideLabels=654353&currStreakNum=873D58&sideNums=873D58&dates=8C6676&border_radius=15" width="100%" />
+</div>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=rishika-athchara&hide_border=true&background=FFF0F1&ring=B66B83&fire=873D58&currStreakLabel=873D58&sideLabels=654353&currStreakNum=873D58&sideNums=873D58&dates=A77D8C&border_radius=15](https://streak-stats.demolab.com?user=rishika-athchara\&hide_border=true\&background=FFF0F1\&ring=B66B83\&fire=873D58\&currStreakLabel=873D58\&sideLabels=654353\&currStreakNum=873D58\&sideNums=873D58\&dates=A77D8C\&border_radius=15)" />
+### ♡ Most Used Languages
 
-\</div>
-
+| Language | Usage | Language | Usage |
+|:---|:---|:---|:---|
+| 🔵 **Python** | `██████████████` 29.07% | 🟡 **JavaScript** | `██████████` 19.97% |
+| 🟤 **Java** | `██████████` 20.31% | 🟣 **CSS** | `███` 5.34% |
+| 🟠 **HTML** | `██████████` 20.21% | ⚫ **C** | `███` 5.10% |
 ---
+
+
+
 
 ## ✧ Achievements & Certifications
 
@@ -125,23 +129,37 @@ My personal digital space showcasing my journey, projects, technical skills, and
 
 ---
 
+
+---
+
 ## ♡ Let's Connect
 
 I'm always open to meeting new people, exchanging ideas, and collaborating on exciting projects.
 
-\<div align="center">
+<div align="center">
 
+<br/>
 
+<a href="https://rishikaathcharaportfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Explore_My_Portfolio-873D58?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-\
+<a href="https://www.linkedin.com/in/rishika-athchara/">
+<img src="https://img.shields.io/badge/LinkedIn-B66B83?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
+<a href="mailto:rishika.athghara2406@gmail.com">
+<img src="https://img.shields.io/badge/Email-D18A9E?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<br/>
+<br/><br/>
 
 **Thanks for visiting my GitHub profile! ♡**
 
 *Connect. Explore. Unite.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:702B46,45\:C47A91,75\:EAB4BE,100\:F9DDE0&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:702B46,45\:C47A91,75\:EAB4BE,100\:F9DDE0\&height=120\&section=footer)" width="100%" />
+<br/>
 
-\</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:702B46,45:C47A91,75:EAB4BE,100:F9DDE0&height=120&section=footer" width="100%" />
+
+</div>
